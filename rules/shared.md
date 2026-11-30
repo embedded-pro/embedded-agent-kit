@@ -84,6 +84,8 @@ Scope: production code. Tests and host tools may use the heap.
 - Update docs before or with any behavioural change.
 - One fact, one place: link, never restate.
 - Visuals: Mermaid or ASCII.
+- Each requirement has one ID: `REQ-<AREA>-<NNN>` (capital letters and digits, then three digits).
+  Define it once. Never reuse or renumber it. A board repo's hardware requirements cite it.
 - Put each document in the folder for its kind: `theory/` (physics, mathematics, algorithms),
   `architecture/` (structure and deployment), `design/` (one component each),
   `verification_and_validation/` (test plans, test design, requirements).
