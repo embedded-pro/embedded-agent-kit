@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.8.0](https://github.com/embedded-pro/embedded-agent-kit/compare/v0.7.0...v0.8.0) (2026-12-28)
+
+
+### Features
+
+* conventional commit rule for commit and pull request titles ([68a5b68](https://github.com/embedded-pro/embedded-agent-kit/commit/68a5b6840187d049c2f27d389ed093017cb64f87))
+* conventional commit rule for commit and pull request titles ([e7c6a2a](https://github.com/embedded-pro/embedded-agent-kit/commit/e7c6a2a0169ff47931dfc740a66ecac6afd7e90e))
+* decisions section replaces open questions ([901a9cd](https://github.com/embedded-pro/embedded-agent-kit/commit/901a9cd9774e0b36ea8439895852bd1601c5cd1c))
+* doc_lint checks toolbox reference libraries ([2f85744](https://github.com/embedded-pro/embedded-agent-kit/commit/2f85744159a8ba425f27f4c187457cd915b8ebec))
+* doc_lint flags Mermaid participant IDs that are keywords ([d89fdf5](https://github.com/embedded-pro/embedded-agent-kit/commit/d89fdf50f62d9f6c7e4b0511a3e544378e427fff))
+* doc_lint reference libraries, decisions section and sentence fixes ([89ebbf1](https://github.com/embedded-pro/embedded-agent-kit/commit/89ebbf18caec1d54502761136ad7d36159f394f0))
+* hw-interface skill and requirement IDs for hardware-agent-kit board repos ([25b3baf](https://github.com/embedded-pro/embedded-agent-kit/commit/25b3baf222edcd427aa6cfbbc1429151ddd5bb33))
+* hw-interface skill and requirement IDs for hardware-agent-kit board repos ([8b05997](https://github.com/embedded-pro/embedded-agent-kit/commit/8b059976b369abc62e496c6e872306f90be4e1fe))
+* **reviewer:** Report a needless comment as a warning ([464aca3](https://github.com/embedded-pro/embedded-agent-kit/commit/464aca34033f8d8899a03e8cf32cac8db19f432d))
+* **rules:** Make no comment the default and check added comments ([5e121cb](https://github.com/embedded-pro/embedded-agent-kit/commit/5e121cb9f0213ec7a13adb955438e2b5a98b229a))
+* **rules:** Make no comment the default and review it as a warning ([791da00](https://github.com/embedded-pro/embedded-agent-kit/commit/791da00e12efd0eefb52237facd84bd8cc33ec8d))
+
+
+### Bug Fixes
+
+* doc_lint measures list items ([df56859](https://github.com/embedded-pro/embedded-agent-kit/commit/df568598be7de6922abf6db9e68f34f4982124eb))
+* doc_lint sentence and math handling ([b04aefe](https://github.com/embedded-pro/embedded-agent-kit/commit/b04aefe72824299785876e6fed85e06e246a62e5))
+* doc_lint skips References sections ([2c086d2](https://github.com/embedded-pro/embedded-agent-kit/commit/2c086d2698bd69dee8945f5fc212e8d0eb10462a))
+
 ## [0.7.0](https://github.com/embedded-pro/embedded-agent-kit/compare/v0.6.0...v0.7.0) (2026-11-26)
 
 
