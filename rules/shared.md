@@ -70,8 +70,9 @@ Scope: production code. Tests and host tools may use the heap.
   No `I` prefix; implementations end in `Impl`.
 - `#pragma once` only.
 - Fixed-width integers. `const`/`constexpr`-correct. Functions ≤ 30 lines (hard limit 50).
-- Comments: non-obvious *why* only, one line. No `TODO`/`FIXME`, commented-out code, or restating the code.
-  Fix or delete a comment the change makes stale.
+- Comments: the default is none. Write one only when a reader would otherwise make a mistake: a non-obvious *why*,
+  one line. No `TODO`/`FIXME`, commented-out code, or restating the code. Fix or delete a comment the change makes stale.
+- Before each commit, read the comments the diff adds. Delete each one that a name, a test or a document already covers.
 
 ## Testing *(shared)*
 
